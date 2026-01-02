@@ -1,0 +1,21 @@
+Oligopoly Chapter Key Points:
+Oligopoly is a market with few dominant firms, high concentration ratios, high barriers to entry, product differentiation, interdependence, and price rigidity. Firms engage in non-price competition and may collude.
+
+Kinked Demand Curve Model:
+- Demand curve kinked at current price.
+- Above kink: elastic (rivals don't follow price increase).
+- Below kink: inelastic (rivals match price decrease).
+- Leads to price rigidity.
+- MR curve has vertical discontinuity; cost changes within gap don't affect price/output.
+
+Game Theory (Prisoner's Dilemma):
+- Firms choose high or low price.
+- Dominant strategy: low price.
+- Nash equilibrium: both low price, lower joint profits.
+- Incentive to collude for higher profits, but risk of cheating.
+
+Video 1 Summary (Kinked Demand Curve):
+Explains price rigidity in oligopoly due to asymmetric responses to price changes. Exam tips: Draw and label the kinked demand curve accurately, explain elasticity differences, discuss implications for price wars and non-price competition.
+
+Video 2 Summary (Game Theory):
+Uses payoff matrix to show interdependence. Nash equilibrium at low prices despite better collusive outcome. Exam tips: Construct payoff matrix, identify dominant strategy and Nash equilibrium, evaluate collusion incentives and barriers.

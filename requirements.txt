@@ -1,0 +1,6 @@
+streamlit
+openai
+gtts
+matplotlib
+requests
+PyPDF2
